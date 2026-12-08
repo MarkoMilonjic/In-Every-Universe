@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bptg2m0vb28dn"]
+
+[ext_resource type="Script" uid="uid://dkvk2e4xfb52" path="res://scripts/endingD.gd" id="1_f5s0e"]
+[ext_resource type="Texture2D" uid="uid://djyhnv3agspc2" path="res://assets/images/Endings/EndingD.png" id="1_k5bg0"]
+[ext_resource type="FontFile" uid="uid://cn53y6nb07s33" path="res://assets/fonts/PixelOperator8.ttf" id="2_rknb4"]
+[ext_resource type="AudioStream" uid="uid://ddch863je33g3" path="res://assets/music/itsAlwaysUs.mp3" id="4_8gpa6"]
+[ext_resource type="Texture2D" uid="uid://4lwgyk54j265" path="res://assets/images/menu/ICON.png" id="5_8gpa6"]
+[ext_resource type="Texture2D" uid="uid://qdfpby3dxsa" path="res://assets/images/menu/reset.png" id="6_nidwe"]
+[ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="6_yr6b3"]
+[ext_resource type="Texture2D" uid="uid://bg2kyx3hy3g02" path="res://assets/images/menu/resetpressed.png" id="7_xmha0"]
+[ext_resource type="Texture2D" uid="uid://c6ilbllqrayk4" path="res://assets/images/menu/resethighlighted.png" id="8_e8ajl"]
+
+[node name="EndingD" type="Node2D" unique_id=1554366139]
+script = ExtResource("1_f5s0e")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1100223903]
+modulate = Color(1.353256, 1.353256, 1.353256, 1)
+self_modulate = Color(1.353256, 1.353256, 1.353256, 1)
+light_mask = 0
+texture_filter = 1
+position = Vector2(362, 241)
+texture = ExtResource("1_k5bg0")
+
+[node name="Label" type="Label" parent="." unique_id=994632117]
+offset_left = 264.0
+offset_top = 252.0
+offset_right = 448.0
+offset_bottom = 275.0
+theme_override_fonts/font = ExtResource("2_rknb4")
+text = "It's Always Us."
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1193176386]
+stream = ExtResource("4_8gpa6")
+autoplay = true
+
+[node name="Title" type="Sprite2D" parent="." unique_id=548670218]
+texture_filter = 1
+position = Vector2(356, 169)
+texture = ExtResource("5_8gpa6")
+
+[node name="Reset" type="TextureButton" parent="." unique_id=237472743]
+offset_left = 627.0
+offset_top = 431.0
+offset_right = 707.0
+offset_bottom = 471.0
+texture_normal = ExtResource("6_nidwe")
+texture_pressed = ExtResource("7_xmha0")
+texture_hover = ExtResource("8_e8ajl")
+
+[node name="buttonSFX" type="AudioStreamPlayer2D" parent="." unique_id=2047882297]
+stream = ExtResource("6_yr6b3")
+bus = &"SFX"
+
+[connection signal="pressed" from="Reset" to="." method="_on_reset_pressed"]

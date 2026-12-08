@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://kf4ypp2rxy3i"]
+
+[ext_resource type="Script" uid="uid://os8tkkc5hs6l" path="res://scripts/endingA.gd" id="1_g86qw"]
+[ext_resource type="Texture2D" uid="uid://0qcb67xb4nv" path="res://assets/images/Endings/EndingA.png" id="1_ocuvi"]
+[ext_resource type="FontFile" uid="uid://cn53y6nb07s33" path="res://assets/fonts/PixelOperator8.ttf" id="2_uh3sd"]
+[ext_resource type="AudioStream" uid="uid://ksj6vs17tlhy" path="res://assets/music/WiltAndDraft.mp3" id="4_e3isi"]
+[ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="5_e3isi"]
+[ext_resource type="Texture2D" uid="uid://qdfpby3dxsa" path="res://assets/images/menu/reset.png" id="5_krfb5"]
+[ext_resource type="Texture2D" uid="uid://bg2kyx3hy3g02" path="res://assets/images/menu/resetpressed.png" id="6_3yqqy"]
+[ext_resource type="Texture2D" uid="uid://c6ilbllqrayk4" path="res://assets/images/menu/resethighlighted.png" id="7_ix3fu"]
+
+[node name="endingA" type="Node2D" unique_id=1074067515]
+script = ExtResource("1_g86qw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=466417646]
+self_modulate = Color(1.353256, 1.353256, 1.353256, 1)
+light_mask = 0
+texture_filter = 1
+position = Vector2(362, 240)
+texture = ExtResource("1_ocuvi")
+
+[node name="Label" type="Label" parent="." unique_id=531993911]
+offset_left = 243.0
+offset_top = 138.0
+offset_right = 445.0
+offset_bottom = 161.0
+theme_override_fonts/font = ExtResource("2_uh3sd")
+text = "Wilt and Dr[a]ft"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1486816301]
+stream = ExtResource("4_e3isi")
+volume_db = -13.371
+autoplay = true
+bus = &"Music"
+
+[node name="Reset" type="TextureButton" parent="." unique_id=144850793]
+texture_filter = 1
+offset_left = 633.0
+offset_top = 430.0
+offset_right = 712.0
+offset_bottom = 470.0
+texture_normal = ExtResource("5_krfb5")
+texture_pressed = ExtResource("6_3yqqy")
+texture_hover = ExtResource("7_ix3fu")
+
+[node name="buttonSFX" type="AudioStreamPlayer2D" parent="." unique_id=1906760782]
+stream = ExtResource("5_e3isi")
+bus = &"SFX"
+
+[connection signal="pressed" from="Reset" to="." method="_on_reset_pressed"]

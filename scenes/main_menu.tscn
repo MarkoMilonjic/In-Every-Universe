@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://cho283ig6ra8"]
+
+[ext_resource type="Script" uid="uid://b8j1u201tj6gf" path="res://scripts/main_menu.gd" id="1_8ln24"]
+[ext_resource type="Texture2D" uid="uid://hppqtw4x24lb" path="res://assets/images/menu/startbutton.png" id="1_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://dy4uday7klaii" path="res://assets/images/menu/background.png" id="2_oa1go"]
+[ext_resource type="Texture2D" uid="uid://b5qc0bmdkcigv" path="res://assets/images/menu/startbuttonpressed.png" id="2_wu84c"]
+[ext_resource type="Texture2D" uid="uid://cxa1ti157a3nd" path="res://assets/images/menu/startbuttonhighlighted.png" id="3_8ln24"]
+[ext_resource type="Texture2D" uid="uid://d2r8uqb1368a5" path="res://assets/images/menu/leave.png" id="3_rcqid"]
+[ext_resource type="Texture2D" uid="uid://cv55f5yofmcxo" path="res://assets/images/menu/leavepressed.png" id="4_1ajci"]
+[ext_resource type="Texture2D" uid="uid://dsjcx1hueigwh" path="res://assets/images/menu/leavehighlighted.png" id="5_7b55j"]
+[ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="5_rtw2f"]
+[ext_resource type="Texture2D" uid="uid://ct4ilnkath6t2" path="res://assets/images/menu/config.png" id="9_5pajh"]
+[ext_resource type="Texture2D" uid="uid://kyc4caehiyh2" path="res://assets/images/menu/configpressed.png" id="10_j7ex8"]
+[ext_resource type="Texture2D" uid="uid://m50vwj35oj3h" path="res://assets/images/menu/confighighlighted.png" id="11_a8gd2"]
+[ext_resource type="Texture2D" uid="uid://4lwgyk54j265" path="res://assets/images/menu/ICON.png" id="13_rcqid"]
+
+[node name="Main Menu" type="Node2D" unique_id=1881858718]
+script = ExtResource("1_8ln24")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=861540062]
+texture_filter = 1
+position = Vector2(364, 244)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_oa1go")
+
+[node name="button_manager" type="Control" parent="." unique_id=468164923]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 721.0
+offset_bottom = 480.0
+
+[node name="Exit" type="TextureButton" parent="button_manager" unique_id=1299979313]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 392.0
+offset_right = 133.0
+offset_bottom = 442.0
+texture_normal = ExtResource("3_rcqid")
+texture_pressed = ExtResource("4_1ajci")
+texture_hover = ExtResource("5_7b55j")
+stretch_mode = 5
+
+[node name="Start" type="TextureButton" parent="button_manager" unique_id=730652373]
+texture_filter = 1
+layout_mode = 0
+offset_left = 1.0
+offset_top = 228.0
+offset_right = 131.0
+offset_bottom = 278.0
+texture_normal = ExtResource("1_bqqt6")
+texture_pressed = ExtResource("2_wu84c")
+texture_hover = ExtResource("3_8ln24")
+stretch_mode = 5
+
+[node name="Config" type="TextureButton" parent="button_manager" unique_id=63040107]
+texture_filter = 1
+layout_mode = 0
+offset_left = 2.0
+offset_top = 308.0
+offset_right = 132.0
+offset_bottom = 358.0
+texture_normal = ExtResource("9_5pajh")
+texture_pressed = ExtResource("10_j7ex8")
+texture_hover = ExtResource("11_a8gd2")
+stretch_mode = 5
+
+[node name="buttonSFX" type="AudioStreamPlayer2D" parent="." unique_id=1002798383]
+stream = ExtResource("5_rtw2f")
+bus = &"SFX"
+
+[node name="Title" type="Sprite2D" parent="." unique_id=455432519]
+texture_filter = 1
+position = Vector2(89, 91)
+texture = ExtResource("13_rcqid")
+
+[connection signal="pressed" from="button_manager/Exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="button_manager/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="button_manager/Config" to="." method="_on_options_pressed"]

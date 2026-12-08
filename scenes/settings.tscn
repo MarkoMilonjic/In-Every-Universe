@@ -1,0 +1,300 @@
+[gd_scene format=3 uid="uid://bnte6w2816g05"]
+
+[ext_resource type="Script" uid="uid://c7n3yv5r5trqc" path="res://scripts/settings.gd" id="1_5p8wc"]
+[ext_resource type="Texture2D" uid="uid://dy4uday7klaii" path="res://assets/images/menu/background.png" id="2_6wm04"]
+[ext_resource type="FontFile" uid="uid://cn53y6nb07s33" path="res://assets/fonts/PixelOperator8.ttf" id="2_r6d6q"]
+[ext_resource type="Texture2D" uid="uid://bogod21xgjg6p" path="res://assets/images/menu/slider.png" id="4_4ppmf"]
+[ext_resource type="Texture2D" uid="uid://bb7v5h340hynr" path="res://assets/images/menu/checkboxpressed.png" id="4_am25x"]
+[ext_resource type="Texture2D" uid="uid://bbpjdavqdq5jm" path="res://assets/images/menu/back.png" id="4_gis3k"]
+[ext_resource type="Texture2D" uid="uid://btlk02kvogblb" path="res://assets/images/menu/checkbox.png" id="5_4ppmf"]
+[ext_resource type="Texture2D" uid="uid://cto5sjtggrk5g" path="res://assets/images/menu/backpressed.png" id="5_83j8s"]
+[ext_resource type="Texture2D" uid="uid://cdtyxrgdc6him" path="res://assets/images/menu/backhighlighted.png" id="6_gjs24"]
+[ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="7_83j8s"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uhhto"]
+bg_color = Color(0.034098037, 0.19110501, 0.37805265, 1)
+border_width_top = 7
+border_color = Color(0.008459984, 0.082866676, 0.18764317, 1)
+shadow_color = Color(0.0142752165, 0.014275218, 0.014275218, 0.6)
+shadow_size = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1g033"]
+bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+border_width_top = 7
+border_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4ppmf"]
+bg_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+border_width_top = 12
+border_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_01roj"]
+bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+border_width_top = 7
+border_color = Color(0.007843138, 0.08235294, 0.1882353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wqwn7"]
+bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+border_width_top = 7
+border_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oe2nd"]
+bg_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+border_width_top = 12
+border_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7kvyq"]
+bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+border_width_top = 7
+border_color = Color(0.007843138, 0.08235294, 0.1882353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ql1j0"]
+bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+border_width_top = 7
+border_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6dbjw"]
+bg_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+border_width_top = 12
+border_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g5y2q"]
+bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+border_width_top = 7
+border_color = Color(0.007843138, 0.08235294, 0.1882353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k00b3"]
+bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+border_width_top = 7
+border_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aisiw"]
+bg_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+border_width_top = 12
+border_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+
+[node name="Settings" type="Control" unique_id=670751420]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5p8wc")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=115496702]
+modulate = Color(0.45262197, 0.45262197, 0.45262197, 1)
+position = Vector2(364, 244)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_6wm04")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1407615187]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1565110369]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=871213359]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1906141534]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_r6d6q")
+theme_override_font_sizes/font_size = 16
+text = "Master Volume:"
+
+[node name="mastervolume" type="HSlider" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=180686185]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = ExtResource("4_4ppmf")
+theme_override_icons/grabber_highlight = ExtResource("4_4ppmf")
+theme_override_styles/slider = SubResource("StyleBoxFlat_uhhto")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_1g033")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_4ppmf")
+min_value = -24.0
+max_value = 24.0
+
+[node name="CheckBox" type="CheckBox" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1078898351]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
+theme_override_colors/font_hover_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_r6d6q")
+theme_override_icons/checked = ExtResource("4_am25x")
+theme_override_icons/unchecked = ExtResource("5_4ppmf")
+text = "Mute All Sound"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=735851919]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=51693709]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_r6d6q")
+text = "Music Volume:"
+
+[node name="musicvolume" type="HSlider" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=605360347]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = ExtResource("4_4ppmf")
+theme_override_icons/grabber_highlight = ExtResource("4_4ppmf")
+theme_override_styles/slider = SubResource("StyleBoxFlat_01roj")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_wqwn7")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_oe2nd")
+min_value = -24.0
+max_value = 24.0
+
+[node name="CheckBox2" type="CheckBox" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=739865018]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
+theme_override_colors/font_hover_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_r6d6q")
+theme_override_icons/checked = ExtResource("4_am25x")
+theme_override_icons/unchecked = ExtResource("5_4ppmf")
+text = "Mute Music"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1887523570]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer3" unique_id=389905425]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_r6d6q")
+text = "SFX Volume:"
+
+[node name="sfxvolume" type="HSlider" parent="MarginContainer/VBoxContainer/HBoxContainer3" unique_id=498575096]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = ExtResource("4_4ppmf")
+theme_override_icons/grabber_highlight = ExtResource("4_4ppmf")
+theme_override_styles/slider = SubResource("StyleBoxFlat_7kvyq")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_ql1j0")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_6dbjw")
+min_value = -24.0
+max_value = 24.0
+
+[node name="CheckBox3" type="CheckBox" parent="MarginContainer/VBoxContainer/HBoxContainer3" unique_id=147593677]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
+theme_override_colors/font_hover_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_r6d6q")
+theme_override_icons/checked = ExtResource("4_am25x")
+theme_override_icons/unchecked = ExtResource("5_4ppmf")
+text = "Mute SFX"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=2090056464]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer4" unique_id=2105560416]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_r6d6q")
+text = "Ambiance Volume:"
+
+[node name="ambiancevolume" type="HSlider" parent="MarginContainer/VBoxContainer/HBoxContainer4" unique_id=419147017]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = ExtResource("4_4ppmf")
+theme_override_icons/grabber_highlight = ExtResource("4_4ppmf")
+theme_override_styles/slider = SubResource("StyleBoxFlat_g5y2q")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_k00b3")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_aisiw")
+min_value = -24.0
+max_value = 24.0
+
+[node name="CheckBox4" type="CheckBox" parent="MarginContainer/VBoxContainer/HBoxContainer4" unique_id=468302171]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
+theme_override_colors/font_hover_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_r6d6q")
+theme_override_icons/checked = ExtResource("4_am25x")
+theme_override_icons/unchecked = ExtResource("5_4ppmf")
+text = "Mute Ambiance"
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1155371346]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Fullscreen" type="CheckBox" parent="MarginContainer/VBoxContainer/HBoxContainer6" unique_id=1937478390]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
+theme_override_colors/font_hover_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_r6d6q")
+theme_override_icons/checked = ExtResource("4_am25x")
+theme_override_icons/unchecked = ExtResource("5_4ppmf")
+button_pressed = true
+text = "Fullscreen"
+
+[node name="Button" type="TextureButton" parent="MarginContainer/VBoxContainer" unique_id=1007042362]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+texture_normal = ExtResource("4_gis3k")
+texture_pressed = ExtResource("5_83j8s")
+texture_hover = ExtResource("6_gjs24")
+
+[node name="buttonSFX" type="AudioStreamPlayer2D" parent="." unique_id=992831658]
+stream = ExtResource("7_83j8s")
+bus = &"SFX"
+
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/HBoxContainer/mastervolume" to="." method="_on_volume_value_changed"]
+[connection signal="toggled" from="MarginContainer/VBoxContainer/HBoxContainer/CheckBox" to="." method="_on_check_box_toggled"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/HBoxContainer2/musicvolume" to="." method="_on_musicvolume_value_changed"]
+[connection signal="toggled" from="MarginContainer/VBoxContainer/HBoxContainer2/CheckBox2" to="." method="_on_check_box_2_toggled"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/HBoxContainer3/sfxvolume" to="." method="_on_sfxvolume_value_changed"]
+[connection signal="toggled" from="MarginContainer/VBoxContainer/HBoxContainer3/CheckBox3" to="." method="_on_check_box_3_toggled"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/HBoxContainer4/ambiancevolume" to="." method="_on_ambiancevolume_value_changed"]
+[connection signal="toggled" from="MarginContainer/VBoxContainer/HBoxContainer4/CheckBox4" to="." method="_on_check_box_4_toggled"]
+[connection signal="toggled" from="MarginContainer/VBoxContainer/HBoxContainer6/Fullscreen" to="." method="_on_fullscreen_toggled"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]

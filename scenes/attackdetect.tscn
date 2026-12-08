@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://iurb6ft677pr"]
+
+[ext_resource type="Script" uid="uid://bn08knoptlfsp" path="res://scripts/attackdetect.gd" id="1_ffk1v"]
+
+[node name="attackdetect" type="Area2D" unique_id=1991627413]
+script = ExtResource("1_ffk1v")
+
+[node name="Timer" type="Timer" parent="." unique_id=406138530]
+one_shot = true

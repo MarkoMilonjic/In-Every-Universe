@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bm5v8xxg773ej"]
+
+[ext_resource type="Script" uid="uid://cpuf5yi8pbxgs" path="res://scripts/game_manager.gd" id="1_glms7"]
+
+[node name="GameManager" type="Node" unique_id=888461209]
+script = ExtResource("1_glms7")
+
+[connection signal="child_entered_tree" from="." to="." method="_on_child_entered_tree"]

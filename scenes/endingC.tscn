@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://cte1gpw0twe4j"]
+
+[ext_resource type="Script" uid="uid://crqio6ddtp8ku" path="res://scripts/endingC.gd" id="1_3g5rx"]
+[ext_resource type="Texture2D" uid="uid://3lr45bugicae" path="res://assets/images/Endings/EndingC.png" id="1_e3rbn"]
+[ext_resource type="FontFile" uid="uid://cn53y6nb07s33" path="res://assets/fonts/PixelOperator8.ttf" id="2_rjn0o"]
+[ext_resource type="AudioStream" uid="uid://bb86lehsrkd38" path="res://assets/music/MeaninglessCatastrophy.mp3" id="4_grleb"]
+[ext_resource type="Texture2D" uid="uid://qdfpby3dxsa" path="res://assets/images/menu/reset.png" id="5_cc6bt"]
+[ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="5_grleb"]
+[ext_resource type="Texture2D" uid="uid://bg2kyx3hy3g02" path="res://assets/images/menu/resetpressed.png" id="6_a4oa2"]
+[ext_resource type="Texture2D" uid="uid://c6ilbllqrayk4" path="res://assets/images/menu/resethighlighted.png" id="7_5sdw8"]
+
+[node name="endingC" type="Node2D" unique_id=1726036306]
+script = ExtResource("1_3g5rx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1903426865]
+light_mask = 0
+texture_filter = 1
+position = Vector2(361, 244)
+texture = ExtResource("1_e3rbn")
+
+[node name="Label" type="Label" parent="." unique_id=1453862248]
+offset_left = 205.0
+offset_top = 37.0
+offset_right = 541.0
+offset_bottom = 60.0
+theme_override_fonts/font = ExtResource("2_rjn0o")
+text = "Meaningless [C]atastrophy"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1163562223]
+stream = ExtResource("4_grleb")
+autoplay = true
+panning_strength = 0.5
+bus = &"Music"
+
+[node name="Reset" type="TextureButton" parent="." unique_id=1071696701]
+offset_left = 624.0
+offset_top = 432.0
+offset_right = 704.0
+offset_bottom = 472.0
+texture_normal = ExtResource("5_cc6bt")
+texture_pressed = ExtResource("6_a4oa2")
+texture_hover = ExtResource("7_5sdw8")
+
+[node name="buttonSFX" type="AudioStreamPlayer2D" parent="." unique_id=1636734144]
+stream = ExtResource("5_grleb")
+bus = &"SFX"
+
+[connection signal="pressed" from="Reset" to="." method="_on_reset_pressed"]

@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://dqgt12mjjqr3x"]
+
+[ext_resource type="Texture2D" uid="uid://dbw3t7bmp0q1p" path="res://assets/images/Endings/EndingB.png" id="1_ip0u8"]
+[ext_resource type="Script" uid="uid://d4lrarkcukm14" path="res://scripts/endingB.gd" id="1_irjxf"]
+[ext_resource type="FontFile" uid="uid://cn53y6nb07s33" path="res://assets/fonts/PixelOperator8.ttf" id="2_66onj"]
+[ext_resource type="AudioStream" uid="uid://btcu18ry71h4j" path="res://assets/music/SwansongAndBegonia.mp3" id="4_0i68w"]
+[ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="5_0i68w"]
+[ext_resource type="Texture2D" uid="uid://qdfpby3dxsa" path="res://assets/images/menu/reset.png" id="5_4w46u"]
+[ext_resource type="Texture2D" uid="uid://bg2kyx3hy3g02" path="res://assets/images/menu/resetpressed.png" id="6_g4h7c"]
+[ext_resource type="Texture2D" uid="uid://c6ilbllqrayk4" path="res://assets/images/menu/resethighlighted.png" id="7_x6x22"]
+
+[node name="endingB" type="Node2D" unique_id=475336272]
+script = ExtResource("1_irjxf")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=532955190]
+modulate = Color(1.353256, 1.353256, 1.353256, 1)
+self_modulate = Color(1.353256, 1.353256, 1.353256, 1)
+light_mask = 0
+texture_filter = 1
+position = Vector2(363, 244)
+texture = ExtResource("1_ip0u8")
+
+[node name="Label" type="Label" parent="." unique_id=1556556822]
+offset_left = 213.0
+offset_top = 238.0
+offset_right = 509.0
+offset_bottom = 261.0
+theme_override_fonts/font = ExtResource("2_66onj")
+text = "[B]egonia and Swansong"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1707010343]
+stream = ExtResource("4_0i68w")
+volume_db = -13.207
+autoplay = true
+bus = &"Music"
+
+[node name="Reset" type="TextureButton" parent="." unique_id=479426952]
+offset_left = 628.0
+offset_top = 433.0
+offset_right = 708.0
+offset_bottom = 473.0
+texture_normal = ExtResource("5_4w46u")
+texture_pressed = ExtResource("6_g4h7c")
+texture_hover = ExtResource("7_x6x22")
+
+[node name="buttonSFX" type="AudioStreamPlayer2D" parent="." unique_id=960420048]
+stream = ExtResource("5_0i68w")
+bus = &"SFX"
+
+[connection signal="pressed" from="Reset" to="." method="_on_reset_pressed"]
