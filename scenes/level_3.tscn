@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bm5v8xxg773ej" path="res://scenes/game_manager.tscn" id="1_uwxec"]
 [ext_resource type="Texture2D" uid="uid://bav4gcaar0vlw" path="res://assets/images/Sprites/frostTileset.png" id="2_1pn4d"]
 [ext_resource type="PackedScene" uid="uid://crqyp7lpplg7t" path="res://scenes/zephyr.tscn" id="3_ah8om"]
+[ext_resource type="PackedScene" uid="uid://bquovblevahl7" path="res://scenes/health_ui_zeph.tscn" id="4_5xqnf"]
 [ext_resource type="PackedScene" uid="uid://bnop66sfdo0ou" path="res://scenes/coin.tscn" id="4_ax3dk"]
 [ext_resource type="PackedScene" uid="uid://cta3vhjlj8ryp" path="res://scenes/inkbrute.tscn" id="5_q2dsb"]
 [ext_resource type="PackedScene" uid="uid://bck83iwm3uecr" path="res://scenes/ink.tscn" id="6_p3r0x"]
@@ -331,6 +332,13 @@ limit_left = 0
 limit_bottom = 1000
 limit_smoothed = true
 position_smoothing_enabled = true
+
+[node name="HealthUIZeph" parent="Zephyr/Camera2D" unique_id=1614009174 instance=ExtResource("4_5xqnf")]
+offset_left = -43.000008
+offset_top = -93.0
+offset_right = -43.000008
+offset_bottom = -93.0
+scale = Vector2(1.5, 1.5)
 
 [node name="Coins" type="Node2D" parent="." unique_id=295688089]
 

@@ -1898,7 +1898,6 @@ scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_rc5ak")
 animation = &"idle"
 autoplay = "idle"
-frame_progress = 0.26307863
 offset = Vector2(5, -2)
 
 [node name="ranged" type="AnimatedSprite2D" parent="AnimatedSprite2D" unique_id=1118429968]

@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bm5v8xxg773ej" path="res://scenes/game_manager.tscn" id="1_yk4f3"]
 [ext_resource type="PackedScene" uid="uid://bn68ebvb8c7lx" path="res://scenes/ivy.tscn" id="2_cp0rv"]
+[ext_resource type="PackedScene" uid="uid://ntbx8lxrc023" path="res://scenes/health_ui_ivy.tscn" id="3_hy5x3"]
 [ext_resource type="Texture2D" uid="uid://bav4gcaar0vlw" path="res://assets/images/Sprites/frostTileset.png" id="3_rr1tt"]
 [ext_resource type="Texture2D" uid="uid://bdhanxgq672ye" path="res://assets/images/BG/Frost/layer1.png" id="4_7ewpb"]
 [ext_resource type="PackedScene" uid="uid://bnop66sfdo0ou" path="res://scenes/coin.tscn" id="4_py6g0"]
@@ -234,6 +235,13 @@ limit_left = 0
 limit_bottom = 2960
 limit_smoothed = true
 position_smoothing_enabled = true
+
+[node name="HealthUIIvy" parent="Ivy/Camera2D" unique_id=877550141 instance=ExtResource("3_hy5x3")]
+offset_left = -110.00005
+offset_top = -323.99994
+offset_right = -110.00005
+offset_bottom = -323.99994
+scale = Vector2(5, 5)
 
 [node name="TileSet" type="Node2D" parent="." unique_id=1168596607]
 

@@ -1,5 +1,8 @@
 extends Node
 
+signal zephyr_hp_changed(new_hp: int)
+signal ivy_hp_changed(new_hp: int)
+
 var coin = 0
 var enemyKilled = 0
 var enemyTotal =  0
@@ -7,6 +10,8 @@ var coinTotal = 0
 var zephbossKilled = 0
 var ivybossKilled = 0
 var level = 1
+var ZephyrHP = 2
+var IvyHP = 2
 
 func _ready() -> void:
 	pass
@@ -21,6 +26,8 @@ func add_coin():
 	coin += 1
 
 func next_level() -> void:
+	ZephyrHP = 2
+	IvyHP = 2
 	if level < 4:
 		level += 1
 		get_tree().change_scene_to_file("res://scenes/level_" + str(level) + ".tscn")
@@ -40,6 +47,16 @@ func zeph_death() -> void:
 func ivy_death() -> void:
 	next_level()
 
+func ZephyrBreakHeart() -> void:
+	if ZephyrHP > 0:
+		ZephyrHP -= 1
+		zephyr_hp_changed.emit(ZephyrHP)
+
+func IvyBreakHeart() -> void:
+		if IvyHP > 0:
+			IvyHP -= 1
+			ivy_hp_changed.emit(IvyHP)
+	
 func ending() -> void:
 	Music.fade_out_all
 	if zephbossKilled > 0 and ivybossKilled == 0:
@@ -60,4 +77,6 @@ func reset() -> void:
 	enemyKilled = 0
 	enemyTotal =  0
 	coinTotal = 0
+	ZephyrHP = 2
+	IvyHP = 2
 	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")

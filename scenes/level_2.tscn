@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://lbl6xv1ra2p7" path="res://assets/images/BG/layer5.png" id="8_igmy8"]
 [ext_resource type="PackedScene" uid="uid://bn68ebvb8c7lx" path="res://scenes/ivy.tscn" id="11_g2hoc"]
 [ext_resource type="PackedScene" uid="uid://c68snu8h5vfys" path="res://scenes/portal.tscn" id="14_fldb1"]
+[ext_resource type="PackedScene" uid="uid://ntbx8lxrc023" path="res://scenes/health_ui_ivy.tscn" id="14_igmy8"]
 [ext_resource type="PackedScene" uid="uid://b42rdu53p3ww8" path="res://scenes/pause_menu.tscn" id="15_guvtl"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7qsfm"]
@@ -392,7 +393,7 @@ scale = Vector2(2, 2)
 texture = ExtResource("8_igmy8")
 
 [node name="Ivy" parent="." unique_id=6718312 instance=ExtResource("11_g2hoc")]
-position = Vector2(195, -532)
+position = Vector2(195, -525)
 
 [node name="Camera2D" type="Camera2D" parent="Ivy" unique_id=1582101974]
 position = Vector2(-0.33332825, 0)
@@ -402,6 +403,13 @@ limit_left = 0
 limit_bottom = 1000
 limit_smoothed = true
 position_smoothing_enabled = true
+
+[node name="HealthUIIvy" parent="Ivy/Camera2D" unique_id=877550141 instance=ExtResource("14_igmy8")]
+offset_left = -110.00001
+offset_top = -314.99997
+offset_right = -70.00001
+offset_bottom = -274.99997
+scale = Vector2(5, 5)
 
 [node name="portal" parent="." unique_id=1680183351 instance=ExtResource("14_fldb1")]
 position = Vector2(5937, 553)

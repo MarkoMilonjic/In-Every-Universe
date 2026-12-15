@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cpuf5yi8pbxgs" path="res://scripts/game_manager.gd" id="1_2aecg"]
 [ext_resource type="FontFile" uid="uid://p7un244p3p2q" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_6dial"]
+[ext_resource type="PackedScene" uid="uid://bquovblevahl7" path="res://scenes/health_ui_zeph.tscn" id="2_7nomh"]
 [ext_resource type="Texture2D" uid="uid://b5e5cblmrdmii" path="res://assets/images/Sprites/tileset.png" id="3_7nomh"]
 [ext_resource type="PackedScene" uid="uid://c7n0mejk1wy4e" path="res://scenes/movingplatform.tscn" id="4_1s4pk"]
 [ext_resource type="PackedScene" uid="uid://bbnwnv3em5s6m" path="res://scenes/killzone.tscn" id="5_x2xxo"]
@@ -309,13 +310,19 @@ shape = SubResource("WorldBoundaryShape2D_2aecg")
 position = Vector2(134, 279)
 
 [node name="Camera2D" type="Camera2D" parent="Zephyr" unique_id=202948187]
-position = Vector2(-0.33332825, 0)
-scale = Vector2(0.33333334, 0.33333334)
+scale = Vector2(0.5, 0.5)
 zoom = Vector2(0.5, 0.5)
 limit_left = 0
-limit_bottom = 1000
+limit_top = -10000003
+limit_bottom = 997
 limit_smoothed = true
 position_smoothing_enabled = true
+
+[node name="HealthUIZeph" parent="Zephyr/Camera2D" unique_id=1766926658 instance=ExtResource("2_7nomh")]
+offset_left = -28.666668
+offset_top = -62.666664
+offset_right = -28.666668
+offset_bottom = -62.666664
 
 [node name="Coins" type="Node2D" parent="." unique_id=1410824938]
 

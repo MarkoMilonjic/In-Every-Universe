@@ -44,7 +44,6 @@ func _on_hurtshape_area_entered(area: Area2D) -> void:
 		GameManager.add_ivy_boss()
 	else:
 		hp = hp - 1
-		print(hp)
 		hitSFX.play()
 		animated_sprite.play("hit")
 		await animated_sprite.animation_finished

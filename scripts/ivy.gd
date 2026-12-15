@@ -151,6 +151,7 @@ func take_damage(amount: int = 1) -> void:
 	if is_dead or is_invincible:
 		return
 	current_hp -= amount
+	GameManager.IvyBreakHeart()
 	if current_hp <= 0:
 		die()
 	else:
