@@ -1953,6 +1953,7 @@ disabled = true
 [node name="dieSFX" type="AudioStreamPlayer2D" parent="SFX" unique_id=1502479276]
 stream = ExtResource("10_qpmd8")
 bus = &"SFX"
+metadata/_edit_group_ = true
 
 [node name="jumpSFX" type="AudioStreamPlayer2D" parent="SFX" unique_id=29012087]
 stream = ExtResource("11_ofshs")

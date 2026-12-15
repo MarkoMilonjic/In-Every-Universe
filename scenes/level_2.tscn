@@ -146,6 +146,38 @@ size = Vector2(716, 20)
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_fldb1"]
 normal = Vector2(1, 0)
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_igmy8"]
+particles_animation = true
+particles_anim_h_frames = 7
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wdtqu"]
+load_path = "res://.godot/imported/leaf.png-c4946f66d9f8b358a8df64068115bd07.ctex"
+
+[sub_resource type="Gradient" id="Gradient_7qsfm"]
+offsets = PackedFloat32Array(0, 0.124223605, 0.6863354, 1)
+colors = PackedColorArray(15.57226, 15.57226, 15.57226, 0, 15.57226, 15.57226, 15.57226, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_tr1x6"]
+gradient = SubResource("Gradient_7qsfm")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_bv48q"]
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(3000, 0, 0)
+emission_shape = 3
+emission_box_extents = Vector3(4000, 1200, 1)
+spread = 20.0
+initial_velocity_min = 20.0
+initial_velocity_max = 80.0
+angular_velocity_min = -1.6093254e-05
+angular_velocity_max = 49.99998
+gravity = Vector3(0, 10, 0)
+scale_min = 0.5
+scale_max = 1.1999999
+color_ramp = SubResource("GradientTexture1D_tr1x6")
+anim_speed_max = 1.0
+
 [node name="Level 2" type="Node2D" unique_id=1534170066]
 
 [node name="GameManager" type="Node" parent="." unique_id=2029426884]
@@ -281,13 +313,13 @@ position = Vector2(2148, -1393)
 [node name="Labels" type="Node2D" parent="." unique_id=149739267]
 
 [node name="Label" type="Label" parent="Labels" unique_id=1871614824]
-offset_left = 33.0
-offset_top = -698.0
-offset_right = 641.0
-offset_bottom = -637.0
+offset_left = 398.0
+offset_top = -642.0
+offset_right = 1006.0
+offset_bottom = -581.0
 theme_override_fonts/font = ExtResource("7_igmy8")
 theme_override_font_sizes/font_size = 16
-text = "Ivys attacks are different from Zephyrs."
+text = "IVYS ATTACKS ARE DIFFERENT FROM ZEPHYRS"
 
 [node name="BG" type="Node2D" parent="." unique_id=977930398]
 z_index = -10
@@ -418,3 +450,12 @@ scale = Vector2(1.6, 1.6)
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2102580321]
 
 [node name="PauseMenu" parent="CanvasLayer" unique_id=396443379 instance=ExtResource("15_guvtl")]
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1906280377]
+material = SubResource("CanvasItemMaterial_igmy8")
+position = Vector2(57, -646)
+amount = 500
+texture = SubResource("CompressedTexture2D_wdtqu")
+visibility_rect = Rect2(-100, -100, 7000, 2000)
+trail_lifetime = 1.25
+process_material = SubResource("ParticleProcessMaterial_bv48q")

@@ -10,8 +10,11 @@
 [ext_resource type="PackedScene" uid="uid://bnop66sfdo0ou" path="res://scenes/coin.tscn" id="7_isj1j"]
 [ext_resource type="PackedScene" uid="uid://bck83iwm3uecr" path="res://scenes/ink.tscn" id="8_so66j"]
 [ext_resource type="Texture2D" uid="uid://cqxaq8iu46033" path="res://assets/images/BG/layer1.png" id="9_tr1x6"]
+[ext_resource type="Texture2D" uid="uid://csbyjvk081mdb" path="res://assets/images/UI/wasd.png" id="10_2cbcq"]
 [ext_resource type="Texture2D" uid="uid://mi6q46hgpo84" path="res://assets/images/BG/layer2.png" id="10_d5akn"]
+[ext_resource type="Texture2D" uid="uid://c3i7av1vxfma6" path="res://assets/images/UI/space.png" id="11_isj1j"]
 [ext_resource type="Texture2D" uid="uid://buwqvd38s22re" path="res://assets/images/BG/layer3.png" id="11_wbtxt"]
+[ext_resource type="Texture2D" uid="uid://ck5ypwnro1hh1" path="res://assets/images/UI/mouse.png" id="12_so66j"]
 [ext_resource type="Texture2D" uid="uid://iw4qkx0bacvc" path="res://assets/images/BG/layer4.png" id="12_x2fux"]
 [ext_resource type="Texture2D" uid="uid://lbl6xv1ra2p7" path="res://assets/images/BG/layer5.png" id="13_s7g0b"]
 [ext_resource type="PackedScene" uid="uid://c68snu8h5vfys" path="res://scenes/portal.tscn" id="14_2aecg"]
@@ -218,6 +221,212 @@ size = Vector2(1628, 20)
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_2aecg"]
 normal = Vector2(1, 0)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_tr1x6"]
+atlas = ExtResource("10_2cbcq")
+region = Rect2(0, 21, 19, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5akn"]
+atlas = ExtResource("10_2cbcq")
+region = Rect2(19, 21, 19, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbtxt"]
+atlas = ExtResource("10_2cbcq")
+region = Rect2(38, 21, 19, 21)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x2fux"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_tr1x6")
+}, {
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_d5akn")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_wbtxt")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s7g0b"]
+atlas = ExtResource("10_2cbcq")
+region = Rect2(0, 63, 19, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mmfjm"]
+atlas = ExtResource("10_2cbcq")
+region = Rect2(19, 63, 19, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k8ld0"]
+atlas = ExtResource("10_2cbcq")
+region = Rect2(38, 63, 19, 21)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mbb35"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_s7g0b")
+}, {
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_mmfjm")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_k8ld0")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iw4em"]
+atlas = ExtResource("10_2cbcq")
+region = Rect2(0, 0, 19, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hnsmf"]
+atlas = ExtResource("10_2cbcq")
+region = Rect2(19, 0, 19, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nossa"]
+atlas = ExtResource("10_2cbcq")
+region = Rect2(38, 0, 19, 21)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hjqri"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_iw4em")
+}, {
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_hnsmf")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_nossa")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hg84p"]
+atlas = ExtResource("11_isj1j")
+region = Rect2(0, 0, 98, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1aans"]
+atlas = ExtResource("11_isj1j")
+region = Rect2(99, 0, 98, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0ron"]
+atlas = ExtResource("11_isj1j")
+region = Rect2(198, 0, 98, 21)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tdlki"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_hg84p")
+}, {
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_1aans")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_q0ron")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v8pws"]
+atlas = ExtResource("12_so66j")
+region = Rect2(0, 0, 37, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rscm6"]
+atlas = ExtResource("12_so66j")
+region = Rect2(38, 0, 37, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wom8k"]
+atlas = ExtResource("12_so66j")
+region = Rect2(76, 0, 37, 49)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wa552"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_v8pws")
+}, {
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_rscm6")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_wom8k")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v0i6o"]
+atlas = ExtResource("12_so66j")
+region = Rect2(0, 50, 37, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bamb7"]
+atlas = ExtResource("12_so66j")
+region = Rect2(38, 50, 37, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8jqp6"]
+atlas = ExtResource("12_so66j")
+region = Rect2(76, 50, 37, 49)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jscgt"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_v0i6o")
+}, {
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_bamb7")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_8jqp6")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_2cbcq"]
+particles_animation = true
+particles_anim_h_frames = 7
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_isj1j"]
+load_path = "res://.godot/imported/leaf.png-c4946f66d9f8b358a8df64068115bd07.ctex"
+
+[sub_resource type="Gradient" id="Gradient_so66j"]
+offsets = PackedFloat32Array(0, 0.124223605, 0.6863354, 1)
+colors = PackedColorArray(15.57226, 15.57226, 15.57226, 0, 15.57226, 15.57226, 15.57226, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_2cbcq"]
+gradient = SubResource("Gradient_so66j")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_d5akn"]
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(3000, 0, 0)
+emission_shape = 3
+emission_box_extents = Vector3(4000, 1200, 1)
+spread = 20.0
+initial_velocity_min = 20.0
+initial_velocity_max = 80.0
+angular_velocity_min = -1.6093254e-05
+angular_velocity_max = 49.99998
+gravity = Vector3(0, 10, 0)
+scale_min = 0.5
+scale_max = 1.1999999
+color_ramp = SubResource("GradientTexture1D_2cbcq")
+anim_speed_max = 1.0
+
 [node name="Level 1" type="Node2D" unique_id=2079101089]
 
 [node name="GameManager" type="Node" parent="." unique_id=888461209]
@@ -356,44 +565,103 @@ position = Vector2(4162, -866)
 position = Vector2(2115, -529)
 
 [node name="Labels" type="Node2D" parent="." unique_id=771348984]
+position = Vector2(-80, 0)
 
 [node name="Label" type="Label" parent="Labels" unique_id=2109843085]
-offset_left = 23.0
-offset_top = 161.0
-offset_right = 381.0
-offset_bottom = 184.0
+offset_left = 415.0
+offset_top = 157.0
+offset_right = 773.0
+offset_bottom = 181.0
 theme_override_fonts/font = ExtResource("2_6dial")
 theme_override_font_sizes/font_size = 16
-text = "Press SPACE or W to jump."
-
-[node name="Label2" type="Label" parent="Labels" unique_id=117999236]
-offset_left = 421.0
-offset_top = 228.0
-offset_right = 923.0
-offset_bottom = 263.0
-theme_override_fonts/font = ExtResource("2_6dial")
-theme_override_font_sizes/font_size = 16
-text = "Press LEFT CLICK to Melee.
-Press RIGHT CLICK to Ranged Attack."
+text = "TO JUMP"
 
 [node name="Label3" type="Label" parent="Labels" unique_id=1630229912]
-offset_left = 1276.0
-offset_top = 180.0
-offset_right = 1716.0
-offset_bottom = 215.0
+offset_left = 1317.0
+offset_top = 178.0
+offset_right = 1757.0
+offset_bottom = 213.0
 theme_override_fonts/font = ExtResource("2_6dial")
 theme_override_font_sizes/font_size = 16
-text = "Press SPACE or W 
-while in the air to Double Jump."
+text = "IN AIR TO DOUBLE JUMP"
 
 [node name="Label4" type="Label" parent="Labels" unique_id=1739956120]
-offset_left = 54.0
-offset_top = 130.0
-offset_right = 412.0
-offset_bottom = 153.0
+offset_left = 250.0
+offset_top = 78.0
+offset_right = 608.0
+offset_bottom = 101.0
 theme_override_fonts/font = ExtResource("2_6dial")
 theme_override_font_sizes/font_size = 16
-text = "Press A/D to move."
+text = "TO MOVE"
+
+[node name="Label2" type="Label" parent="Labels" unique_id=26446630]
+offset_left = 780.0
+offset_top = 245.0
+offset_right = 1138.0
+offset_bottom = 269.0
+theme_override_fonts/font = ExtResource("2_6dial")
+theme_override_font_sizes/font_size = 16
+text = "TO MELEE"
+
+[node name="A" type="AnimatedSprite2D" parent="Labels" unique_id=1127560397]
+position = Vector2(119, 83)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_x2fux")
+autoplay = "default"
+frame_progress = 0.8666841
+
+[node name="D" type="AnimatedSprite2D" parent="Labels" unique_id=1403925124]
+position = Vector2(206.00002, 83)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_mbb35")
+autoplay = "default"
+
+[node name="W" type="AnimatedSprite2D" parent="Labels" unique_id=365992303]
+position = Vector2(119, 161)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_hjqri")
+autoplay = "default"
+
+[node name="space" type="AnimatedSprite2D" parent="Labels" unique_id=228061352]
+position = Vector2(283.00003, 166.00002)
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_tdlki")
+autoplay = "default"
+
+[node name="W2" type="AnimatedSprite2D" parent="Labels" unique_id=847573794]
+position = Vector2(1338.5, 137.5)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_hjqri")
+autoplay = "default"
+
+[node name="space2" type="AnimatedSprite2D" parent="Labels" unique_id=1702795476]
+position = Vector2(1502.5, 142.50002)
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_tdlki")
+autoplay = "default"
+
+[node name="leftclick" type="AnimatedSprite2D" parent="Labels" unique_id=1591240859]
+position = Vector2(716, 253)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_wa552")
+autoplay = "default"
+frame_progress = 0.3656838
+
+[node name="rightclick" type="AnimatedSprite2D" parent="Labels" unique_id=1386309618]
+position = Vector2(715, 391)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_jscgt")
+autoplay = "default"
+frame_progress = 0.82230407
+
+[node name="Label5" type="Label" parent="Labels" unique_id=1224539147]
+offset_left = 778.0
+offset_top = 380.0
+offset_right = 1136.0
+offset_bottom = 404.0
+theme_override_fonts/font = ExtResource("2_6dial")
+theme_override_font_sizes/font_size = 16
+text = "TO RANGED"
 
 [node name="BG" type="Node2D" parent="." unique_id=2116407572]
 z_index = -10
@@ -488,5 +756,14 @@ scale = Vector2(1.6, 1.6)
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=490137947]
 
 [node name="PauseMenu" parent="CanvasLayer" unique_id=396443379 instance=ExtResource("15_6dial")]
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1476831781]
+material = SubResource("CanvasItemMaterial_2cbcq")
+position = Vector2(57, -646)
+amount = 500
+texture = SubResource("CompressedTexture2D_isj1j")
+visibility_rect = Rect2(-100, -100, 7000, 2000)
+trail_lifetime = 1.25
+process_material = SubResource("ParticleProcessMaterial_d5akn")
 
 [connection signal="child_entered_tree" from="GameManager" to="GameManager" method="_on_child_entered_tree"]

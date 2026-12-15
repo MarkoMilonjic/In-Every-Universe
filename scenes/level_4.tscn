@@ -220,6 +220,26 @@ _data = {
 &"move": SubResource("Animation_py6g0")
 }
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_hy5x3"]
+particles_animation = true
+particles_anim_h_frames = 7
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_dmmei"]
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(3000, 0, 0)
+emission_shape = 3
+emission_box_extents = Vector3(12000, 2700, 1)
+spread = 20.0
+initial_velocity_min = 20.0
+initial_velocity_max = 80.0
+angular_velocity_min = -1.6093254e-05
+angular_velocity_max = 49.99998
+gravity = Vector3(0, 10, 0)
+scale_min = 3.0
+scale_max = 6.0
+
 [node name="level_4" type="Node2D" unique_id=333999266]
 
 [node name="GameManager" parent="." unique_id=888461209 instance=ExtResource("1_yk4f3")]
@@ -515,3 +535,11 @@ position = Vector2(14073, 1654)
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=560542674]
 
 [node name="PauseMenu" parent="CanvasLayer" unique_id=396443379 instance=ExtResource("14_g31h8")]
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1535513237]
+material = SubResource("CanvasItemMaterial_hy5x3")
+position = Vector2(57, -646)
+amount = 100000
+visibility_rect = Rect2(-100, -100, 19000, 4000)
+trail_lifetime = 1.25
+process_material = SubResource("ParticleProcessMaterial_dmmei")
