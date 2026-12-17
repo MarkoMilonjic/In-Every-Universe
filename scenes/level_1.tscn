@@ -608,7 +608,7 @@ position = Vector2(119, 83)
 scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_x2fux")
 autoplay = "default"
-frame_progress = 0.8666841
+frame_progress = 0.69249505
 
 [node name="D" type="AnimatedSprite2D" parent="Labels" unique_id=1403925124]
 position = Vector2(206.00002, 83)
@@ -645,14 +645,14 @@ position = Vector2(716, 253)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_wa552")
 autoplay = "default"
-frame_progress = 0.3656838
+frame_progress = 0.4614409
 
 [node name="rightclick" type="AnimatedSprite2D" parent="Labels" unique_id=1386309618]
 position = Vector2(715, 391)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_jscgt")
 autoplay = "default"
-frame_progress = 0.82230407
+frame_progress = 0.58708155
 
 [node name="Label5" type="Label" parent="Labels" unique_id=1224539147]
 offset_left = 778.0
