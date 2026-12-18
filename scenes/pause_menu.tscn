@@ -2,17 +2,17 @@
 
 [ext_resource type="Script" uid="uid://cpblk2fvo8nat" path="res://scripts/pause_menu.gd" id="1_myx47"]
 [ext_resource type="Shader" uid="uid://baod6w5tobyly" path="res://scripts/new_shader.gdshader" id="2_kukqi"]
-[ext_resource type="Texture2D" uid="uid://dd230vmimccyf" path="res://assets/images/menu/resume.png" id="3_cmnsq"]
 [ext_resource type="Texture2D" uid="uid://bwq5esu3mla1e" path="res://assets/images/menu/pause.png" id="3_ofnjo"]
-[ext_resource type="Texture2D" uid="uid://bg88vh1ub6mst" path="res://assets/images/menu/resumpressed.png" id="4_ofnjo"]
-[ext_resource type="Texture2D" uid="uid://dwnmqbbbpoxsx" path="res://assets/images/menu/resumehighlighted.png" id="5_1rgno"]
-[ext_resource type="Texture2D" uid="uid://qdfpby3dxsa" path="res://assets/images/menu/reset.png" id="6_4hnlu"]
-[ext_resource type="Texture2D" uid="uid://bg2kyx3hy3g02" path="res://assets/images/menu/resetpressed.png" id="7_3o3g3"]
-[ext_resource type="Texture2D" uid="uid://c6ilbllqrayk4" path="res://assets/images/menu/resethighlighted.png" id="8_h5b1d"]
-[ext_resource type="Texture2D" uid="uid://cv55f5yofmcxo" path="res://assets/images/menu/leavepressed.png" id="9_avs0h"]
-[ext_resource type="Texture2D" uid="uid://d2r8uqb1368a5" path="res://assets/images/menu/leave.png" id="10_1rgno"]
-[ext_resource type="Texture2D" uid="uid://dsjcx1hueigwh" path="res://assets/images/menu/leavehighlighted.png" id="10_ar2xs"]
+[ext_resource type="Texture2D" uid="uid://dot763fd2huc" path="res://assets/images/menu/Buttons/Resume1.png" id="4_1rgno"]
+[ext_resource type="Texture2D" uid="uid://b4lwlmibbwxub" path="res://assets/images/menu/Buttons/Resume3.png" id="5_4hnlu"]
+[ext_resource type="Texture2D" uid="uid://bhc3oqut80mge" path="res://assets/images/menu/Buttons/Resume2.png" id="6_3o3g3"]
+[ext_resource type="Texture2D" uid="uid://nwcoo6uidb6f" path="res://assets/images/menu/Buttons/Reset1.png" id="7_h5b1d"]
+[ext_resource type="Texture2D" uid="uid://bb8ygpu0vg2vq" path="res://assets/images/menu/Buttons/Reset3.png" id="8_avs0h"]
+[ext_resource type="Texture2D" uid="uid://d4eu2co1wksc8" path="res://assets/images/menu/Buttons/Reset2.png" id="9_ar2xs"]
+[ext_resource type="Texture2D" uid="uid://brgsxf1qpllsm" path="res://assets/images/menu/Buttons/Leave1.png" id="10_jkjer"]
+[ext_resource type="Texture2D" uid="uid://bcnsfkehb6dfv" path="res://assets/images/menu/Buttons/Leave3.png" id="11_5gujb"]
 [ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="11_jkjer"]
+[ext_resource type="Texture2D" uid="uid://8eom8u2iqvft" path="res://assets/images/menu/Buttons/Leave2.png" id="12_fy126"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_5d2l8"]
 shader = ExtResource("2_kukqi")
@@ -306,25 +306,25 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
-texture_normal = ExtResource("3_cmnsq")
-texture_pressed = ExtResource("4_ofnjo")
-texture_hover = ExtResource("5_1rgno")
+texture_normal = ExtResource("4_1rgno")
+texture_pressed = ExtResource("5_4hnlu")
+texture_hover = ExtResource("6_3o3g3")
 
 [node name="Reset" type="TextureButton" parent="PanelContainer/VBoxContainer" unique_id=925945508]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
-texture_normal = ExtResource("6_4hnlu")
-texture_pressed = ExtResource("7_3o3g3")
-texture_hover = ExtResource("8_h5b1d")
+texture_normal = ExtResource("7_h5b1d")
+texture_pressed = ExtResource("8_avs0h")
+texture_hover = ExtResource("9_ar2xs")
 
 [node name="Leave" type="TextureButton" parent="PanelContainer/VBoxContainer" unique_id=39321105]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
-texture_normal = ExtResource("10_1rgno")
-texture_pressed = ExtResource("9_avs0h")
-texture_hover = ExtResource("10_ar2xs")
+texture_normal = ExtResource("10_jkjer")
+texture_pressed = ExtResource("11_5gujb")
+texture_hover = ExtResource("12_fy126")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=594987615]
 libraries/ = SubResource("AnimationLibrary_1s2dm")

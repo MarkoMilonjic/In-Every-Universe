@@ -4,10 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://3lr45bugicae" path="res://assets/images/Endings/EndingC.png" id="1_e3rbn"]
 [ext_resource type="FontFile" uid="uid://cn53y6nb07s33" path="res://assets/fonts/PixelOperator8.ttf" id="2_rjn0o"]
 [ext_resource type="AudioStream" uid="uid://bb86lehsrkd38" path="res://assets/music/MeaninglessCatastrophy.mp3" id="4_grleb"]
-[ext_resource type="Texture2D" uid="uid://qdfpby3dxsa" path="res://assets/images/menu/reset.png" id="5_cc6bt"]
+[ext_resource type="Texture2D" uid="uid://nwcoo6uidb6f" path="res://assets/images/menu/Buttons/Reset1.png" id="5_cc6bt"]
 [ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="5_grleb"]
-[ext_resource type="Texture2D" uid="uid://bg2kyx3hy3g02" path="res://assets/images/menu/resetpressed.png" id="6_a4oa2"]
-[ext_resource type="Texture2D" uid="uid://c6ilbllqrayk4" path="res://assets/images/menu/resethighlighted.png" id="7_5sdw8"]
+[ext_resource type="Texture2D" uid="uid://bb8ygpu0vg2vq" path="res://assets/images/menu/Buttons/Reset3.png" id="6_a4oa2"]
+[ext_resource type="Texture2D" uid="uid://d4eu2co1wksc8" path="res://assets/images/menu/Buttons/Reset2.png" id="7_5sdw8"]
 
 [node name="endingC" type="Node2D" unique_id=1726036306]
 script = ExtResource("1_3g5rx")
@@ -33,10 +33,10 @@ panning_strength = 0.5
 bus = &"Music"
 
 [node name="Reset" type="TextureButton" parent="." unique_id=1071696701]
-offset_left = 624.0
-offset_top = 432.0
-offset_right = 704.0
-offset_bottom = 472.0
+offset_left = 586.0
+offset_top = 436.0
+offset_right = 716.0
+offset_bottom = 476.0
 texture_normal = ExtResource("5_cc6bt")
 texture_pressed = ExtResource("6_a4oa2")
 texture_hover = ExtResource("7_5sdw8")

@@ -5,11 +5,11 @@
 [ext_resource type="FontFile" uid="uid://cn53y6nb07s33" path="res://assets/fonts/PixelOperator8.ttf" id="2_r6d6q"]
 [ext_resource type="Texture2D" uid="uid://bogod21xgjg6p" path="res://assets/images/menu/slider.png" id="4_4ppmf"]
 [ext_resource type="Texture2D" uid="uid://bb7v5h340hynr" path="res://assets/images/menu/checkboxpressed.png" id="4_am25x"]
-[ext_resource type="Texture2D" uid="uid://bbpjdavqdq5jm" path="res://assets/images/menu/back.png" id="4_gis3k"]
 [ext_resource type="Texture2D" uid="uid://btlk02kvogblb" path="res://assets/images/menu/checkbox.png" id="5_4ppmf"]
-[ext_resource type="Texture2D" uid="uid://cto5sjtggrk5g" path="res://assets/images/menu/backpressed.png" id="5_83j8s"]
-[ext_resource type="Texture2D" uid="uid://cdtyxrgdc6him" path="res://assets/images/menu/backhighlighted.png" id="6_gjs24"]
+[ext_resource type="Texture2D" uid="uid://brgsxf1qpllsm" path="res://assets/images/menu/Buttons/Leave1.png" id="7_4ppmf"]
 [ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="7_83j8s"]
+[ext_resource type="Texture2D" uid="uid://bcnsfkehb6dfv" path="res://assets/images/menu/Buttons/Leave3.png" id="8_uhhto"]
+[ext_resource type="Texture2D" uid="uid://8eom8u2iqvft" path="res://assets/images/menu/Buttons/Leave2.png" id="9_1g033"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uhhto"]
 bg_color = Color(0.034098037, 0.19110501, 0.37805265, 1)
@@ -280,9 +280,9 @@ text = "Fullscreen"
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 8
-texture_normal = ExtResource("4_gis3k")
-texture_pressed = ExtResource("5_83j8s")
-texture_hover = ExtResource("6_gjs24")
+texture_normal = ExtResource("7_4ppmf")
+texture_pressed = ExtResource("8_uhhto")
+texture_hover = ExtResource("9_1g033")
 
 [node name="buttonSFX" type="AudioStreamPlayer2D" parent="." unique_id=992831658]
 stream = ExtResource("7_83j8s")

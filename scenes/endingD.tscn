@@ -5,10 +5,10 @@
 [ext_resource type="FontFile" uid="uid://cn53y6nb07s33" path="res://assets/fonts/PixelOperator8.ttf" id="2_rknb4"]
 [ext_resource type="AudioStream" uid="uid://ddch863je33g3" path="res://assets/music/itsAlwaysUs.mp3" id="4_8gpa6"]
 [ext_resource type="Texture2D" uid="uid://4lwgyk54j265" path="res://assets/images/menu/ICON.png" id="5_8gpa6"]
-[ext_resource type="Texture2D" uid="uid://qdfpby3dxsa" path="res://assets/images/menu/reset.png" id="6_nidwe"]
+[ext_resource type="Texture2D" uid="uid://nwcoo6uidb6f" path="res://assets/images/menu/Buttons/Reset1.png" id="6_nidwe"]
 [ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="6_yr6b3"]
-[ext_resource type="Texture2D" uid="uid://bg2kyx3hy3g02" path="res://assets/images/menu/resetpressed.png" id="7_xmha0"]
-[ext_resource type="Texture2D" uid="uid://c6ilbllqrayk4" path="res://assets/images/menu/resethighlighted.png" id="8_e8ajl"]
+[ext_resource type="Texture2D" uid="uid://bb8ygpu0vg2vq" path="res://assets/images/menu/Buttons/Reset3.png" id="7_xmha0"]
+[ext_resource type="Texture2D" uid="uid://d4eu2co1wksc8" path="res://assets/images/menu/Buttons/Reset2.png" id="8_e8ajl"]
 
 [node name="EndingD" type="Node2D" unique_id=1554366139]
 script = ExtResource("1_f5s0e")
@@ -39,10 +39,10 @@ position = Vector2(356, 169)
 texture = ExtResource("5_8gpa6")
 
 [node name="Reset" type="TextureButton" parent="." unique_id=237472743]
-offset_left = 627.0
-offset_top = 431.0
-offset_right = 707.0
-offset_bottom = 471.0
+offset_left = 587.0
+offset_top = 435.0
+offset_right = 717.0
+offset_bottom = 475.0
 texture_normal = ExtResource("6_nidwe")
 texture_pressed = ExtResource("7_xmha0")
 texture_hover = ExtResource("8_e8ajl")

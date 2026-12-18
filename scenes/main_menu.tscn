@@ -1,17 +1,17 @@
 [gd_scene format=3 uid="uid://cho283ig6ra8"]
 
 [ext_resource type="Script" uid="uid://b8j1u201tj6gf" path="res://scripts/main_menu.gd" id="1_8ln24"]
-[ext_resource type="Texture2D" uid="uid://hppqtw4x24lb" path="res://assets/images/menu/startbutton.png" id="1_bqqt6"]
 [ext_resource type="Texture2D" uid="uid://dy4uday7klaii" path="res://assets/images/menu/background.png" id="2_oa1go"]
-[ext_resource type="Texture2D" uid="uid://b5qc0bmdkcigv" path="res://assets/images/menu/startbuttonpressed.png" id="2_wu84c"]
-[ext_resource type="Texture2D" uid="uid://cxa1ti157a3nd" path="res://assets/images/menu/startbuttonhighlighted.png" id="3_8ln24"]
-[ext_resource type="Texture2D" uid="uid://d2r8uqb1368a5" path="res://assets/images/menu/leave.png" id="3_rcqid"]
-[ext_resource type="Texture2D" uid="uid://cv55f5yofmcxo" path="res://assets/images/menu/leavepressed.png" id="4_1ajci"]
-[ext_resource type="Texture2D" uid="uid://dsjcx1hueigwh" path="res://assets/images/menu/leavehighlighted.png" id="5_7b55j"]
+[ext_resource type="Texture2D" uid="uid://brgsxf1qpllsm" path="res://assets/images/menu/Buttons/Leave1.png" id="3_rcqid"]
+[ext_resource type="Texture2D" uid="uid://bcnsfkehb6dfv" path="res://assets/images/menu/Buttons/Leave3.png" id="4_1ajci"]
+[ext_resource type="Texture2D" uid="uid://8eom8u2iqvft" path="res://assets/images/menu/Buttons/Leave2.png" id="5_7b55j"]
 [ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="5_rtw2f"]
-[ext_resource type="Texture2D" uid="uid://ct4ilnkath6t2" path="res://assets/images/menu/config.png" id="9_5pajh"]
-[ext_resource type="Texture2D" uid="uid://kyc4caehiyh2" path="res://assets/images/menu/configpressed.png" id="10_j7ex8"]
-[ext_resource type="Texture2D" uid="uid://m50vwj35oj3h" path="res://assets/images/menu/confighighlighted.png" id="11_a8gd2"]
+[ext_resource type="Texture2D" uid="uid://dcghe4rj7se1r" path="res://assets/images/menu/Buttons/Start1.png" id="6_rcqid"]
+[ext_resource type="Texture2D" uid="uid://dxyj803wuvwo" path="res://assets/images/menu/Buttons/Start3.png" id="7_1ajci"]
+[ext_resource type="Texture2D" uid="uid://cefx2oh3s2ipo" path="res://assets/images/menu/Buttons/Start2.png" id="8_7b55j"]
+[ext_resource type="Texture2D" uid="uid://cd0v36mhwwwcj" path="res://assets/images/menu/Buttons/Config1.png" id="9_5pajh"]
+[ext_resource type="Texture2D" uid="uid://duvd64yymiqxj" path="res://assets/images/menu/Buttons/Config3.png" id="10_j7ex8"]
+[ext_resource type="Texture2D" uid="uid://bhc77tjdc1dey" path="res://assets/images/menu/Buttons/Config2.png" id="11_a8gd2"]
 [ext_resource type="Texture2D" uid="uid://4lwgyk54j265" path="res://assets/images/menu/ICON.png" id="13_rcqid"]
 
 [node name="Main Menu" type="Node2D" unique_id=1881858718]
@@ -47,9 +47,9 @@ offset_left = 1.0
 offset_top = 228.0
 offset_right = 131.0
 offset_bottom = 278.0
-texture_normal = ExtResource("1_bqqt6")
-texture_pressed = ExtResource("2_wu84c")
-texture_hover = ExtResource("3_8ln24")
+texture_normal = ExtResource("6_rcqid")
+texture_pressed = ExtResource("7_1ajci")
+texture_hover = ExtResource("8_7b55j")
 stretch_mode = 5
 
 [node name="Config" type="TextureButton" parent="button_manager" unique_id=63040107]

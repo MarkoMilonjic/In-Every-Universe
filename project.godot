@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="In Every Universe"
-run/main_scene="uid://b2uy5bk3e68se"
+run/main_scene="uid://cho283ig6ra8"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="uid://bti7ccinlfhvh"
 

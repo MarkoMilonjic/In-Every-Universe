@@ -5,9 +5,9 @@
 [ext_resource type="FontFile" uid="uid://cn53y6nb07s33" path="res://assets/fonts/PixelOperator8.ttf" id="2_66onj"]
 [ext_resource type="AudioStream" uid="uid://btcu18ry71h4j" path="res://assets/music/SwansongAndBegonia.mp3" id="4_0i68w"]
 [ext_resource type="AudioStream" uid="uid://c10y0s5m6sbjh" path="res://assets/sounds/button_press.mp3" id="5_0i68w"]
-[ext_resource type="Texture2D" uid="uid://qdfpby3dxsa" path="res://assets/images/menu/reset.png" id="5_4w46u"]
-[ext_resource type="Texture2D" uid="uid://bg2kyx3hy3g02" path="res://assets/images/menu/resetpressed.png" id="6_g4h7c"]
-[ext_resource type="Texture2D" uid="uid://c6ilbllqrayk4" path="res://assets/images/menu/resethighlighted.png" id="7_x6x22"]
+[ext_resource type="Texture2D" uid="uid://nwcoo6uidb6f" path="res://assets/images/menu/Buttons/Reset1.png" id="5_4w46u"]
+[ext_resource type="Texture2D" uid="uid://bb8ygpu0vg2vq" path="res://assets/images/menu/Buttons/Reset3.png" id="6_g4h7c"]
+[ext_resource type="Texture2D" uid="uid://d4eu2co1wksc8" path="res://assets/images/menu/Buttons/Reset2.png" id="7_x6x22"]
 
 [node name="endingB" type="Node2D" unique_id=475336272]
 script = ExtResource("1_irjxf")
@@ -35,10 +35,10 @@ autoplay = true
 bus = &"Music"
 
 [node name="Reset" type="TextureButton" parent="." unique_id=479426952]
-offset_left = 628.0
-offset_top = 433.0
-offset_right = 708.0
-offset_bottom = 473.0
+offset_left = 589.0
+offset_top = 438.0
+offset_right = 719.0
+offset_bottom = 478.0
 texture_normal = ExtResource("5_4w46u")
 texture_pressed = ExtResource("6_g4h7c")
 texture_hover = ExtResource("7_x6x22")
