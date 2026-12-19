@@ -12,66 +12,66 @@
 [ext_resource type="Texture2D" uid="uid://8eom8u2iqvft" path="res://assets/images/menu/Buttons/Leave2.png" id="9_1g033"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uhhto"]
-bg_color = Color(0.034098037, 0.19110501, 0.37805265, 1)
+bg_color = Color(1, 1, 1, 1)
 border_width_top = 7
 border_color = Color(0.008459984, 0.082866676, 0.18764317, 1)
 shadow_color = Color(0.0142752165, 0.014275218, 0.014275218, 0.6)
 shadow_size = 8
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1g033"]
-bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+bg_color = Color(1, 1, 1, 1)
 border_width_top = 7
-border_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+border_color = Color(0, 0, 0, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4ppmf"]
-bg_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+bg_color = Color(1, 1, 1, 1)
 border_width_top = 12
-border_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+border_color = Color(0, 0, 0, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_01roj"]
-bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+bg_color = Color(1, 1, 1, 1)
 border_width_top = 7
 border_color = Color(0.007843138, 0.08235294, 0.1882353, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wqwn7"]
-bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+bg_color = Color(1, 1, 1, 1)
 border_width_top = 7
-border_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+border_color = Color(0, 0, 0, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oe2nd"]
-bg_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+bg_color = Color(1, 1, 1, 1)
 border_width_top = 12
-border_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+border_color = Color(0, 0, 0, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7kvyq"]
-bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+bg_color = Color(1, 1, 1, 1)
 border_width_top = 7
 border_color = Color(0.007843138, 0.08235294, 0.1882353, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ql1j0"]
-bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+bg_color = Color(1, 1, 1, 1)
 border_width_top = 7
-border_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+border_color = Color(0, 0, 0, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6dbjw"]
-bg_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+bg_color = Color(18.892157, 18.892157, 18.892157, 1)
 border_width_top = 12
-border_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+border_color = Color(0, 0, 0, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g5y2q"]
-bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+bg_color = Color(1, 1, 1, 1)
 border_width_top = 7
 border_color = Color(0.007843138, 0.08235294, 0.1882353, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k00b3"]
-bg_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+bg_color = Color(18.892157, 18.892157, 18.892157, 1)
 border_width_top = 7
-border_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+border_color = Color(0, 0, 0, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aisiw"]
-bg_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+bg_color = Color(0.08896377, 0.33243325, 0.25941628, 1)
 border_width_top = 12
-border_color = Color(0.03529412, 0.19215687, 0.3764706, 1)
+border_color = Color(0, 0, 0, 1)
 
 [node name="Settings" type="Control" unique_id=670751420]
 layout_mode = 3
@@ -105,10 +105,10 @@ size_flags_vertical = 0
 
 [node name="label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1906141534]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_r6d6q")
 theme_override_font_sizes/font_size = 16
 text = "Master Volume:"
@@ -128,12 +128,11 @@ max_value = 24.0
 [node name="CheckBox" type="CheckBox" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1078898351]
 layout_mode = 2
 size_flags_horizontal = 10
-theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
-theme_override_colors/font_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
-theme_override_colors/font_hover_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
-theme_override_colors/font_hover_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.007843138, 0.043137256, 0.09803922, 1)
+theme_override_colors/font_hover_color = Color(0.019607844, 0.09803922, 0.14117648, 1)
+theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_r6d6q")
 theme_override_icons/checked = ExtResource("4_am25x")
 theme_override_icons/unchecked = ExtResource("5_4ppmf")
@@ -145,10 +144,10 @@ size_flags_vertical = 0
 
 [node name="label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=51693709]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_r6d6q")
 text = "Music Volume:"
 
@@ -167,12 +166,11 @@ max_value = 24.0
 [node name="CheckBox2" type="CheckBox" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=739865018]
 layout_mode = 2
 size_flags_horizontal = 10
-theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
-theme_override_colors/font_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
-theme_override_colors/font_hover_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
-theme_override_colors/font_hover_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.007843138, 0.043137256, 0.09803922, 1)
+theme_override_colors/font_hover_color = Color(0.019607844, 0.09803922, 0.14117648, 1)
+theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_r6d6q")
 theme_override_icons/checked = ExtResource("4_am25x")
 theme_override_icons/unchecked = ExtResource("5_4ppmf")
@@ -184,10 +182,10 @@ size_flags_vertical = 0
 
 [node name="label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer3" unique_id=389905425]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_r6d6q")
 text = "SFX Volume:"
 
@@ -206,12 +204,12 @@ max_value = 24.0
 [node name="CheckBox3" type="CheckBox" parent="MarginContainer/VBoxContainer/HBoxContainer3" unique_id=147593677]
 layout_mode = 2
 size_flags_horizontal = 10
-theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
-theme_override_colors/font_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
-theme_override_colors/font_hover_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
-theme_override_colors/font_hover_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.007843138, 0.043137256, 0.09803922, 1)
+theme_override_colors/font_hover_color = Color(0.019607844, 0.09803922, 0.14117648, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.019607844, 0.09803922, 0.14117648, 1)
+theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_r6d6q")
 theme_override_icons/checked = ExtResource("4_am25x")
 theme_override_icons/unchecked = ExtResource("5_4ppmf")
@@ -223,11 +221,12 @@ size_flags_vertical = 0
 
 [node name="label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer4" unique_id=2105560416]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_r6d6q")
+theme_override_font_sizes/font_size = 16
 text = "Ambiance Volume:"
 
 [node name="ambiancevolume" type="HSlider" parent="MarginContainer/VBoxContainer/HBoxContainer4" unique_id=419147017]
@@ -245,12 +244,11 @@ max_value = 24.0
 [node name="CheckBox4" type="CheckBox" parent="MarginContainer/VBoxContainer/HBoxContainer4" unique_id=468302171]
 layout_mode = 2
 size_flags_horizontal = 10
-theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
-theme_override_colors/font_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
-theme_override_colors/font_hover_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
-theme_override_colors/font_hover_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.007843138, 0.043137256, 0.09803922, 1)
+theme_override_colors/font_hover_color = Color(0.019607844, 0.09803922, 0.14117648, 1)
+theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_r6d6q")
 theme_override_icons/checked = ExtResource("4_am25x")
 theme_override_icons/unchecked = ExtResource("5_4ppmf")
@@ -264,12 +262,11 @@ size_flags_vertical = 3
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
-theme_override_colors/font_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
-theme_override_colors/font_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
-theme_override_colors/font_hover_color = Color(0.07450981, 0.29803923, 0.5647059, 1)
-theme_override_colors/font_hover_pressed_color = Color(0.5529412, 0.74509805, 0.4862745, 1)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.007843138, 0.043137256, 0.09803922, 1)
+theme_override_colors/font_hover_color = Color(0.019607844, 0.09803922, 0.14117648, 1)
+theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_r6d6q")
 theme_override_icons/checked = ExtResource("4_am25x")
 theme_override_icons/unchecked = ExtResource("5_4ppmf")
