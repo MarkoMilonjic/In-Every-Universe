@@ -22,8 +22,9 @@ func get_coin_total() -> void:
 	coinTotal =  get_tree().get_nodes_in_group("Coins").size()
 func add_enemy():
 	enemyKilled += 1
-func add_coin():
+func add_coin() -> int:
 	coin += 1
+	return coin
 
 func next_level() -> void:
 	ZephyrHP = 2
@@ -71,7 +72,6 @@ func ending() -> void:
 func reset() -> void:
 	zephbossKilled = 0
 	ivybossKilled = 0
-	coin = 0
 	level = 1
 	coin = 0
 	enemyKilled = 0

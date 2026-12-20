@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://bjbuawvt3ab1y"]
+
+[ext_resource type="Texture2D" uid="uid://c125m55gaqax5" path="res://assets/images/Sprites/coin-ui.png" id="1_hj0ky"]
+[ext_resource type="Script" uid="uid://buqrwgcf7ctnp" path="res://scripts/coin_ui.gd" id="1_rkybt"]
+[ext_resource type="FontFile" uid="uid://cn53y6nb07s33" path="res://assets/fonts/PixelOperator8.ttf" id="2_to2q1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_to2q1"]
+atlas = ExtResource("1_hj0ky")
+region = Rect2(0, 0, 11, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rkybt"]
+atlas = ExtResource("1_hj0ky")
+region = Rect2(11, 0, 11, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7osge"]
+atlas = ExtResource("1_hj0ky")
+region = Rect2(22, 0, 11, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hd0ur"]
+atlas = ExtResource("1_hj0ky")
+region = Rect2(33, 0, 11, 11)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hh7fv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_to2q1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rkybt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7osge")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hd0ur")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="CoinUI" type="Control" unique_id=312506426]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rkybt")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=168282728]
+texture_filter = 1
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_hh7fv")
+autoplay = "default"
+frame_progress = 0.8035824
+
+[node name="CoinCountLabel" type="Label" parent="." unique_id=415465839]
+layout_mode = 0
+offset_left = 19.0
+offset_top = -10.0
+offset_right = 59.0
+offset_bottom = 13.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_constants/outline_size = 1
+theme_override_fonts/font = ExtResource("2_to2q1")
+theme_override_font_sizes/font_size = 16
+text = ": 0"

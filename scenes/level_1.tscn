@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://bbnwnv3em5s6m" path="res://scenes/killzone.tscn" id="5_x2xxo"]
 [ext_resource type="PackedScene" uid="uid://crqyp7lpplg7t" path="res://scenes/zephyr.tscn" id="6_2cbcq"]
 [ext_resource type="PackedScene" uid="uid://bnop66sfdo0ou" path="res://scenes/coin.tscn" id="7_isj1j"]
+[ext_resource type="PackedScene" uid="uid://bjbuawvt3ab1y" path="res://scenes/coin_ui.tscn" id="7_so66j"]
 [ext_resource type="PackedScene" uid="uid://bck83iwm3uecr" path="res://scenes/ink.tscn" id="8_so66j"]
 [ext_resource type="Texture2D" uid="uid://cqxaq8iu46033" path="res://assets/images/BG/layer1.png" id="9_tr1x6"]
 [ext_resource type="Texture2D" uid="uid://csbyjvk081mdb" path="res://assets/images/UI/wasd.png" id="10_2cbcq"]
@@ -532,6 +533,17 @@ offset_left = -28.666668
 offset_top = -62.666664
 offset_right = -28.666668
 offset_bottom = -62.666664
+
+[node name="CoinUI" parent="Zephyr/Camera2D" unique_id=312506426 instance=ExtResource("7_so66j")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = -72.0
+offset_top = -178.66667
+offset_right = -72.0
+offset_bottom = -178.66667
+grow_horizontal = 1
+grow_vertical = 1
 
 [node name="Coins" type="Node2D" parent="." unique_id=1410824938]
 
