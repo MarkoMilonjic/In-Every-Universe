@@ -10,6 +10,7 @@ enum State { IDLE, ATTACK, HURT, DEAD }
 @onready var jump_sfx: AudioStreamPlayer2D = $SFX/jumpSFX
 @onready var ranged_sfx: AudioStreamPlayer2D = $SFX/rangedSFX
 @onready var charge_sfx: AudioStreamPlayer2D = $SFX/chargeSFX
+@onready var coin_loss_sfx: AudioStreamPlayer2D = $SFX/coinlossSFX
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 
@@ -136,11 +137,8 @@ func _start_attack(is_melee: bool, on_floor: bool) -> void:
 	if is_melee:
 		if on_floor:
 			anim_name = "melee_left" if facing_left else "melee"
-			attack_shape.set_deferred("disabled", false)
-			attack_shape_2.set_deferred("disabled", false)
 		else:
 			anim_name = "air_melee_left" if facing_left else "air_melee"
-			air_shape.set_deferred("disabled", false)
 		if melee_sfx.stream != null:
 			melee_sfx.play()
 	else:
@@ -148,11 +146,8 @@ func _start_attack(is_melee: bool, on_floor: bool) -> void:
 			anim_name = "ranged_left" if facing_left else "ranged"
 		else:
 			anim_name = "air_ranged_left" if facing_left else "air_ranged"
-		ranged_shape.set_deferred("disabled", false)
-		if ranged_sfx.stream != null:
-			ranged_sfx.play()
-		if charge_sfx.stream != null:
-			charge_sfx.play()
+
+
 
 	state_timer = _get_anim_duration(anim_name, 0.35)
 	if animation_player.has_animation(anim_name):
@@ -235,7 +230,11 @@ func _on_animation_player_finished(anim_name: StringName) -> void:
 func take_damage(amount: int = 1) -> void:
 	if state == State.DEAD or is_invincible:
 		return
-
+	if GameManager.coin >= 10:
+			GameManager.lose_coins()
+			coin_loss_sfx.play()
+			hurt()
+			return
 	current_hp -= amount
 	GameManager.IvyBreakHeart()
 

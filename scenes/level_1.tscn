@@ -430,6 +430,19 @@ anim_speed_max = 1.0
 
 [node name="Level 1" type="Node2D" unique_id=2079101089]
 
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1761450279]
+
+[node name="CoinUI" parent="CanvasLayer2" unique_id=312506426 instance=ExtResource("7_so66j")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 30.0
+offset_top = 30.0
+offset_right = 30.0
+offset_bottom = 30.0
+grow_horizontal = 1
+grow_vertical = 1
+
 [node name="GameManager" type="Node" parent="." unique_id=888461209]
 unique_name_in_owner = true
 script = ExtResource("1_2aecg")
@@ -534,17 +547,6 @@ offset_top = -62.666664
 offset_right = -28.666668
 offset_bottom = -62.666664
 
-[node name="CoinUI" parent="Zephyr/Camera2D" unique_id=312506426 instance=ExtResource("7_so66j")]
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_left = -72.0
-offset_top = -178.66667
-offset_right = -72.0
-offset_bottom = -178.66667
-grow_horizontal = 1
-grow_vertical = 1
-
 [node name="Coins" type="Node2D" parent="." unique_id=1410824938]
 
 [node name="Area2D" parent="Coins" unique_id=231067124 groups=["Coins"] instance=ExtResource("7_isj1j")]
@@ -585,7 +587,7 @@ offset_top = 157.0
 offset_right = 773.0
 offset_bottom = 181.0
 theme_override_colors/font_color = Color(0.007843138, 0.043137256, 0.09803922, 1)
-theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_colors/font_outline_color = Color(1.2014508, 1.2014508, 1.2014508, 1)
 theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_6dial")
 theme_override_font_sizes/font_size = 16
@@ -597,7 +599,7 @@ offset_top = 178.0
 offset_right = 1757.0
 offset_bottom = 213.0
 theme_override_colors/font_color = Color(0.007843138, 0.043137256, 0.09803922, 1)
-theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_colors/font_outline_color = Color(1.353256, 1.353256, 1.353256, 1)
 theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_6dial")
 theme_override_font_sizes/font_size = 16
@@ -609,7 +611,7 @@ offset_top = 78.0
 offset_right = 608.0
 offset_bottom = 101.0
 theme_override_colors/font_color = Color(0.007843138, 0.043137256, 0.09803922, 1)
-theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_colors/font_outline_color = Color(1.353256, 1.353256, 1.353256, 1)
 theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_6dial")
 theme_override_font_sizes/font_size = 16
@@ -621,7 +623,7 @@ offset_top = 245.0
 offset_right = 1138.0
 offset_bottom = 269.0
 theme_override_colors/font_color = Color(0.007843138, 0.043137256, 0.09803922, 1)
-theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_colors/font_outline_color = Color(1.353256, 1.353256, 1.353256, 1)
 theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_6dial")
 theme_override_font_sizes/font_size = 16
@@ -684,7 +686,7 @@ offset_top = 380.0
 offset_right = 1136.0
 offset_bottom = 404.0
 theme_override_colors/font_color = Color(0.007843138, 0.043137256, 0.09803922, 1)
-theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_colors/font_outline_color = Color(1.353256, 1.353256, 1.353256, 1)
 theme_override_constants/outline_size = 1
 theme_override_fonts/font = ExtResource("2_6dial")
 theme_override_font_sizes/font_size = 16

@@ -1,13 +1,9 @@
 extends Control
 @onready var coin_count_label: Label = $CoinCountLabel
 
-
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	GameManager.coin_added.connect(_update_label)
+	_update_label(GameManager.coin)
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	if(GameManager.add_coin() > 1):
-		pass
+func _update_label(amount: int) -> void:
+	coin_count_label.text = ": " + str(amount)

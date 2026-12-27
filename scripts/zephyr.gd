@@ -10,7 +10,7 @@ enum State { IDLE, ATTACK, HURT, DEAD }
 @onready var melee_sfx: AudioStreamPlayer2D = $SFX/meleeSFX
 @onready var jump_sfx: AudioStreamPlayer2D = $SFX/jumpSFX
 @onready var ranged_sfx: AudioStreamPlayer2D = $SFX/rangedSFX
-
+@onready var coin_loss_sfx: AudioStreamPlayer2D = $SFX/coinlossSFX
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var attack_area: Area2D = $AttackArea
 @onready var attack_shape: CollisionShape2D = $AttackArea/CollisionShape2D
@@ -121,12 +121,10 @@ func _start_attack(is_melee: bool, on_floor: bool) -> void:
 	var anim_name := ""
 	if is_melee:
 		anim_name = "melee" if on_floor else "air_melee"
-		attack_shape.set_deferred("disabled", false)
 		if melee_sfx.stream != null:
 			melee_sfx.play()
 	else:
 		anim_name = "ranged" if on_floor else "air_ranged"
-		ranged_shape.set_deferred("disabled", false)
 		if ranged_sfx.stream != null:
 			ranged_sfx.play()
 
@@ -205,7 +203,11 @@ func _on_animation_player_finished(anim_name: StringName) -> void:
 func take_damage(amount: int = 1) -> void:
 	if state == State.DEAD or is_invincible:
 		return
-
+	if GameManager.coin >= 10:
+			GameManager.lose_coins()
+			coin_loss_sfx.play()
+			hurt()
+			return
 	current_hp -= amount
 	GameManager.ZephyrBreakHeart()
 

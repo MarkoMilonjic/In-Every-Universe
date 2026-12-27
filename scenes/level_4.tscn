@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ntbx8lxrc023" path="res://scenes/health_ui_ivy.tscn" id="3_hy5x3"]
 [ext_resource type="Texture2D" uid="uid://bav4gcaar0vlw" path="res://assets/images/Sprites/frostTileset.png" id="3_rr1tt"]
 [ext_resource type="Texture2D" uid="uid://bdhanxgq672ye" path="res://assets/images/BG/Frost/layer1.png" id="4_7ewpb"]
+[ext_resource type="PackedScene" uid="uid://bjbuawvt3ab1y" path="res://scenes/coin_ui.tscn" id="4_dmmei"]
 [ext_resource type="PackedScene" uid="uid://bnop66sfdo0ou" path="res://scenes/coin.tscn" id="4_py6g0"]
 [ext_resource type="PackedScene" uid="uid://bck83iwm3uecr" path="res://scenes/ink.tscn" id="5_g31h8"]
 [ext_resource type="Texture2D" uid="uid://dkrtsag58t5j3" path="res://assets/images/BG/Frost/layer2.png" id="5_py6g0"]
@@ -243,6 +244,19 @@ scale_max = 6.0
 [node name="level_4" type="Node2D" unique_id=333999266]
 
 [node name="GameManager" parent="." unique_id=888461209 instance=ExtResource("1_yk4f3")]
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1733191393]
+
+[node name="CoinUI" parent="CanvasLayer2" unique_id=312506426 instance=ExtResource("4_dmmei")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 30.0
+offset_top = 30.0
+offset_right = 30.0
+offset_bottom = 30.0
+grow_horizontal = 1
+grow_vertical = 1
 
 [node name="Ivy" parent="." unique_id=6718312 instance=ExtResource("2_cp0rv")]
 position = Vector2(375, 2)

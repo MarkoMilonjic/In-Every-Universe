@@ -16,6 +16,7 @@
 [ext_resource type="AudioStream" uid="uid://jnmw3m5i001w" path="res://assets/sounds/jump.wav" id="11_pj7n1"]
 [ext_resource type="AudioStream" uid="uid://c6nq7lnajb8w5" path="res://assets/sounds/wind_melee.wav" id="12_540k0"]
 [ext_resource type="AudioStream" uid="uid://blunai6doegm5" path="res://assets/sounds/wind_ranged2.mp3" id="14_h1578"]
+[ext_resource type="AudioStream" uid="uid://cqcc4vso73h6x" path="res://assets/sounds/CoinLoss.mp3" id="17_kx7i2"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_h1578"]
 atlas = ExtResource("2_f0qaq")
@@ -1336,6 +1337,11 @@ bus = &"SFX"
 [node name="rangedSFX" type="AudioStreamPlayer2D" parent="SFX" unique_id=964439615]
 stream = ExtResource("14_h1578")
 volume_db = -9.079
+bus = &"SFX"
+
+[node name="coinlossSFX" type="AudioStreamPlayer2D" parent="SFX" unique_id=338815530]
+stream = ExtResource("17_kx7i2")
+volume_db = -3.566
 bus = &"SFX"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1283073614]

@@ -2,7 +2,7 @@ extends Node
 
 signal zephyr_hp_changed(new_hp: int)
 signal ivy_hp_changed(new_hp: int)
-
+signal coin_added(new_coin: int)
 var coin = 0
 var enemyKilled = 0
 var enemyTotal =  0
@@ -24,7 +24,11 @@ func add_enemy():
 	enemyKilled += 1
 func add_coin() -> int:
 	coin += 1
+	coin_added.emit(coin)
 	return coin
+func lose_coins() -> void:
+	coin = 0
+	coin_added.emit(coin)
 
 func next_level() -> void:
 	ZephyrHP = 2

@@ -17,6 +17,7 @@
 [ext_resource type="AudioStream" uid="uid://ookro6n2vdm" path="res://assets/sounds/ivy_melee.wav" id="13_7mwf7"]
 [ext_resource type="AudioStream" uid="uid://cidvi5saip0oe" path="res://assets/sounds/ivy_ranged.mp3" id="15_fsi4u"]
 [ext_resource type="AudioStream" uid="uid://d3a0kptbq02s7" path="res://assets/sounds/charge.mp3" id="16_fsi4u"]
+[ext_resource type="AudioStream" uid="uid://cqcc4vso73h6x" path="res://assets/sounds/CoinLoss.mp3" id="18_6bjun"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_v814r"]
 atlas = ExtResource("1_qkack")
@@ -1977,6 +1978,11 @@ bus = &"SFX"
 stream = ExtResource("16_fsi4u")
 volume_db = -9.992
 pitch_scale = 0.83
+bus = &"SFX"
+
+[node name="coinlossSFX" type="AudioStreamPlayer2D" parent="SFX" unique_id=1113311718]
+stream = ExtResource("18_6bjun")
+volume_db = -3.566
 bus = &"SFX"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=374530020]
